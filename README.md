@@ -2,7 +2,7 @@
 
 ### Course registration through natural language
 
-Syllo is an AI-powered course registration and academic planning experience designed to simplify how students discover, select, and schedule university courses.
+Syllo is an AI-powered course registration and academic planning experience designed to simplify how students schedule university courses.
 
 Instead of manually navigating complex registration interfaces, students can describe their academic goals and scheduling preferences in natural language. Syllo combines the Anthropic Claude API, structured course data, and a constraint-based scheduling engine to translate student requests into personalized semester schedules.
 
@@ -76,6 +76,8 @@ Explore prototype course and instructor insights, including predicted difficulty
 ## Product Direction
 
 Our long-term vision is to integrate natural-language interaction into the university course registration process, allowing students to move from describing their preferences to reviewing a personalized schedule and, ultimately, registering through supported university systems.
+
+To guide this development, our team has conducted interviews with 10 Lehigh students to better understand their registration challenges, secured faculty oversight from Professor Houria Oudghiri, and engaged other software engineering teams to explore collaboration. We are also working with Lehigh's Library and Technology Services (LTS) to explore potential university system integration.
 
 Syllo is currently a private demo using simulated and limited catalog data. It is not yet connected to university registration or single sign-on systems. Degree-planning and course-insight features remain prototypes, not official degree audits or validated academic predictions.
 
